@@ -1,0 +1,24 @@
+SIMULATION EN LIGNE — ce qui va sur GitHub
+==========================================
+
+Téléversez tout le contenu de ce dossier à la racine du dépôt (https://omoijade.github.io/vetsimulation/).
+Remplacez les fichiers du même nom ; n'ajoutez rien d'autre.
+
+  index.html      le jeu (la page qui s'ouvre)
+  app.js          le jeu : son fonctionnement
+  data.js         le jeu : ses chiffres (services, salaires, règles)
+  i18n.js         le jeu : ses textes en français et en anglais
+  styles.css      le jeu : son apparence
+  carnet.html     le carnet des étudiants
+  guide-fr.html   le guide des professeurs, en français (images comprises)
+  guide-en.html   le guide des professeurs, en anglais (images comprises)
+
+Liens à donner :
+  le jeu         https://omoijade.github.io/vetsimulation/
+  le carnet      https://omoijade.github.io/vetsimulation/carnet.html
+  le guide       https://omoijade.github.io/vetsimulation/guide-fr.html
+
+À NE JAMAIS AJOUTER : les notes de l'animateur, la semaine de l'enseignant, le briefing,
+le dossier d'équipe, le cadre de recherche, le dossier « outils ». Ils sont pour vous seul.
+
+Ce dossier est refait à chaque « node outils/verifier-tout.js » : ne le modifiez pas à la main.
